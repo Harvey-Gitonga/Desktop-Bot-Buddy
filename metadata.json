@@ -1,0 +1,6 @@
+{
+  "name": "Kino",
+  "description": "A cross-platform 3D robotic chat buddy that learns your daily routines, manages reminders, roams your screen, and drafts Email and WhatsApp replies for Windows and Linux.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
